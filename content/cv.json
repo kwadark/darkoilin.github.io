@@ -3,9 +3,21 @@
     "title": "Employment",
     "entries": [
       {
+        "title": "Postdoctoral Teaching Fellow",
+        "organization": "School of Humanities, University of Nova Gorica",
+        "dates": "2026 – ongoing",
+        "logo": "assets/images/institution-placeholder.svg",
+        "logo_alt": "University of Nova Gorica logo",
+        "flag": "SI",
+        "flag_alt": "Slovenia flag"
+      },
+  {
+    "title": "Employment",
+    "entries": [
+      {
         "title": "Research Assistant",
         "organization": "Research Centre for Humanities, University of Nova Gorica",
-        "dates": "2023 – ongoing",
+        "dates": "2023 – 2026",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "University of Nova Gorica logo",
         "flag": "SI",
@@ -28,7 +40,7 @@
       {
         "title": "Ph.D. Humanities – Literary Studies",
         "organization": "University of Nova Gorica, Graduate School",
-        "dates": "2022 – ongoing",
+        "dates": "2022 – 2026",
         "logo": "assets/images/institution-placeholder.svg",
         "logo_alt": "University of Nova Gorica logo",
         "flag": "SI",
@@ -79,6 +91,27 @@
       }
     ]
   },
+      {
+    "title": "Teaching Experience",
+    "entries": [
+      {
+        "title": "Postdoctoral Teaching Fellow",
+        "organization": "School of Humanities, University of Nova Gorica",
+        "dates": "2026 – ongoing",
+        "logo": "assets/images/institution-placeholder.svg",
+        "logo_alt": "University of Nova Gorica logo",
+        "flag": "SI",
+        "flag_alt": "Slovenia flag",
+        "bullets": [
+          "Contemporary Literary Theory (M.A.)",
+          "Academic Writing (M.A.)",
+          "Humanities Seminar 1 (M.A.)",
+          "Cultural Industries and the Creative Sector in the EU (BA.)",
+          "Introduction to Literature (B.A.)",
+          "The Balkans Between History and Imagination  (B.A.)",
+          "Creative Digital and Media Practice  (B.A.)"
+        ]
+      }
   {
     "title": "Teaching Experience",
     "entries": [
