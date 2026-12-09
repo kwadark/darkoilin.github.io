@@ -3,12 +3,15 @@ const FLAG_BASE_URL = "https://cdn.jsdelivr.net/npm/flagpack-core@2.0.0/svg/l/";
 
 const createCvEntry = (entry) => {
   const article = document.createElement("article");
-  article.className = "cv-li-entry";
+  article.className = entry.logo ? "cv-li-entry" : "cv-li-entry cv-li-entry-no-logo";
 
-  const logo = document.createElement("img");
-  logo.className = "cv-li-logo";
-  logo.src = window.resolveSiteUrl(entry.logo);
-  logo.alt = entry.logo_alt || "";
+  if (entry.logo) {
+    const logo = document.createElement("img");
+    logo.className = "cv-li-logo";
+    logo.src = window.resolveSiteUrl(entry.logo);
+    logo.alt = entry.logo_alt || "";
+    article.appendChild(logo);
+  }
 
   const content = document.createElement("div");
   content.className = "cv-li-content";
@@ -44,7 +47,7 @@ const createCvEntry = (entry) => {
     });
     content.appendChild(bullets);
   }
-  article.append(logo, content);
+  article.appendChild(content);
   return article;
 };
 
