@@ -11,9 +11,6 @@
         "flag": "SI",
         "flag_alt": "Slovenia flag"
       },
-  {
-    "title": "Employment",
-    "entries": [
       {
         "title": "Research Assistant",
         "organization": "Research Centre for Humanities, University of Nova Gorica",
@@ -110,11 +107,8 @@
           "Introduction to Literature (B.A.)",
           "The Balkans Between History and Imagination  (B.A.)",
           "Creative Digital and Media Practice  (B.A.)"
-        ]
-      }
-  {
-    "title": "Teaching Experience",
-    "entries": [
+        ],
+        [
       {
         "title": "Teaching Assistant",
         "organization": "School of Humanities, University of Nova Gorica",
